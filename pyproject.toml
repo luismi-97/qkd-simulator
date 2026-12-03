@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qkd-simulator"
+version = "0.1.0"
+description = "Simulador académico de distribución cuántica de claves (BB84, B92, E91) con ruido, ataques y post-procesado, sobre Qiskit Aer."
+# readme = "README.md"      # descomentar cuando exista el README
+# license = "..."           # añadir al elegir licencia (SPDX; requiere setuptools>=77)
+requires-python = ">=3.12"
+authors = [{ name = "Luismi" }]   # TODO: nombre completo
+keywords = ["quantum", "cryptography", "QKD", "BB84", "B92", "E91", "qiskit"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+# Cotas inferiores orientativas: ajústalas a lo que tengas instalado
+# (pip freeze | grep -iE "qiskit|numpy|matplotlib|streamlit|pytest").
+dependencies = [
+    "qiskit>=1.0",
+    "qiskit-aer>=0.14",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5"]
+
+[project.scripts]
+qkd-simulator = "qkd.cli:main"
+
+# --- empaquetado: layout src ---
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["qkd*"]
+
+# --- pytest ---
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+markers = [
+    "slow: usa Qiskit Aer de verdad (validación física y de extremo a extremo); excluir con -m 'not slow'",
+]
+filterwarnings = [
+    "ignore:FigureCanvasAgg is non-interactive:UserWarning",
+]
+
+[tool.coverage.run]
+source = ["qkd"]
+
+# --- ruff: solo errores reales (sintaxis, nombres sin definir, imports sin usar) ---
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F"]

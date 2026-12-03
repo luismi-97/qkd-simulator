@@ -1,0 +1,101 @@
+Ejecutando: BB84 | ruido=none | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== BB84 | ruido=none | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0000 +- 0.0000
+Longitud promedio: 1004.6
+Longitud clave final promedio: 864.1 +- 20.1
+Key rate promedio: 0.4321 [bits clave final / qubit enviado]
+Tasa de abortos: 0.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 0.0% [runs con errores residuales tras Cascade]
+Ejecutando: B92 | ruido=none | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== B92 | ruido=none | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0000 +- 0.0000
+Longitud promedio: 502.8
+Longitud clave final promedio: 412.5 +- 18.0
+Key rate promedio: 0.2062 [bits clave final / qubit enviado]
+Tasa de abortos: 0.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 0.0% [runs con errores residuales tras Cascade]
+Ejecutando: E91 | ruido=none | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== E91 | ruido=none | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0000 +- 0.0000
+Longitud promedio: 440.4
+Longitud clave final promedio: 356.3 +- 16.9
+Key rate promedio: 0.1781 [bits clave final / qubit enviado]
+Tasa de abortos: 0.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 0.0% [runs con errores residuales tras Cascade]
+S (CHSH) promedio: 2.8261
+Ejecutando: BB84 | ruido=depolarizing(p=0.06) | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== BB84 | ruido=depolarizing(p=0.06) | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0301 +- 0.0050
+Longitud promedio: 1004.6
+Longitud clave final promedio: 315.4 +- 177.1
+Key rate promedio: 0.1577 [bits clave final / qubit enviado]
+Tasa de abortos: 20.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 20.0% [runs con errores residuales tras Cascade]
+Ejecutando: BB84 | ruido=amplitude_damping(p=0.1) | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== BB84 | ruido=amplitude_damping(p=0.1) | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0377 +- 0.0060
+Longitud promedio: 1004.6
+Longitud clave final promedio: 320.4 +- 128.0
+Key rate promedio: 0.1602 [bits clave final / qubit enviado]
+Tasa de abortos: 8.3% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 8.3% [runs con errores residuales tras Cascade]
+Ejecutando: BB84 | ruido=none | ataque=intercept | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== BB84 | ruido=none | ataque=intercept | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.2491 +- 0.0129
+Longitud promedio: 1004.6
+Longitud clave final promedio: 0.0 +- 0.0
+Key rate promedio: 0.0000 [bits clave final / qubit enviado]
+Tasa de abortos: 100.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 0.0% [runs con errores residuales tras Cascade]
+Ejecutando: BB84 | ruido=none | ataque=partial(p=0.3) | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== BB84 | ruido=none | ataque=partial(p=0.3) | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.0759 +- 0.0078
+Longitud promedio: 1004.6
+Longitud clave final promedio: 21.8 +- 45.8
+Key rate promedio: 0.0109 [bits clave final / qubit enviado]
+Tasa de abortos: 73.3% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 6.7% [runs con errores residuales tras Cascade]
+Ejecutando: B92 | ruido=none | ataque=intercept | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== B92 | ruido=none | ataque=intercept | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.3338 +- 0.0167
+Longitud promedio: 752.5
+Longitud clave final promedio: 0.0 +- 0.0
+Key rate promedio: 0.0000 [bits clave final / qubit enviado]
+Tasa de abortos: 100.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 0.0% [runs con errores residuales tras Cascade]
+Ejecutando: E91 | ruido=depolarizing(p=0.2) | ataque=none | qubits=2000 | runs=60
+(esto puede tardar según --qubits x --runs)
+
+=== E91 | ruido=depolarizing(p=0.2) | ataque=none | qubits=2000 | runs=60 ===
+Runs: 60  Qubits/run: 2000
+QBER promedio: 0.1793 +- 0.0150
+Longitud promedio: 440.4
+Longitud clave final promedio: 0.0 +- 0.0
+Key rate promedio: 0.0000 [bits clave final / qubit enviado]
+Tasa de abortos: 100.0% [runs con clave final = 0 bits o verificación fallida]
+Fallos de verificación: 3.3% [runs con errores residuales tras Cascade]
+S (CHSH) promedio: 1.7956
